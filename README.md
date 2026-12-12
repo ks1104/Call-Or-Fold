@@ -55,6 +55,4 @@ Rename the provided files to these names when adding them to the repository, or 
 2. Read the report sections on hand evaluation, equity, betting logic, and pot settlement.
 3. Run the corresponding notebook cells to inspect the calculations, examples, and invariant checks.
 
-## Scope and limitations
 
-This is an educational and experimental project. The notebook and report describe the approaches and checks included in the implementation; they do not establish that every component is production-hardened, that the AI plays optimally, or that the browser game is a server-authoritative online poker platform.
